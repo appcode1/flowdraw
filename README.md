@@ -128,3 +128,6 @@ pnpm --filter @flowdraw/desktop exec tauri build --bundles nsis
 ```
 
 Final artifacts are in **`release/flowdraw-1.0.0-windows-x64/`** (`flowdraw_1.0.0_x64-setup.exe`, `flowdraw.exe` + `WebView2Loader.dll`, `flowdraw-1.0.0-windows-x64-portable.zip`, `THIRD_PARTY_NOTICES.txt`, `RELEASE.md`); rebuild that folder with `node scripts/make-release.mjs`. **Portable users: keep `WebView2Loader.dll` beside `flowdraw.exe`, or just run the installer.** Checksums and verification evidence are in [docs/07-delivery-plan.md](docs/07-delivery-plan.md) §3.
+
+### Windows-x64 Portable version 1.0.0
+Download: https://github.com/appcode1/flowdraw/releases/download/1.0-windows-x64-portable/flowdraw-1.0.0-windows-portable.zip
