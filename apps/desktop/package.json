@@ -1,0 +1,36 @@
+{
+  "name": "@flowdraw/desktop",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "flowdraw desktop app (Tauri 2 shell + React/Excalidraw renderer)",
+  "scripts": {
+    "prepare-deps": "node scripts/prepare-fonts.mjs && node scripts/prepare-deps.mjs",
+    "dev": "node scripts/prepare-fonts.mjs && node scripts/prepare-deps.mjs && vite --port 5173 --strictPort",
+    "build": "node scripts/prepare-fonts.mjs && node scripts/prepare-deps.mjs && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@excalidraw/excalidraw": "0.18.1",
+    "@flowdraw/core": "workspace:*",
+    "@tauri-apps/api": "^2.1.1",
+    "lz-string": "1.5.0",
+    "pako": "2.0.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.1.0",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "1.49.1",
+    "typescript": "5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "2.1.8"
+  }
+}

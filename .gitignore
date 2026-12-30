@@ -1,0 +1,12 @@
+node_modules/
+dist/
+apps/desktop/public/excalidraw-assets/
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+apps/desktop/e2e/last-run.log
+apps/desktop/e2e/desktop-last-run.log
+*.local
+.DS_Store
+Thumbs.db
+
+release/

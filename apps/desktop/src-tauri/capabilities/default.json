@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capabilities for the main window: core APIs plus only the plugins flowdraw uses. All file access goes through the app's own commands, which authorize every path.",
+  "windows": ["main"],
+  "permissions": ["core:default", "dialog:default", "opener:default", "window-state:default"]
+}

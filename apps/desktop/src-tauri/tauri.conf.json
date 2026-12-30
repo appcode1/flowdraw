@@ -1,0 +1,68 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "flowdraw",
+  "version": "1.0.0",
+  "identifier": "app.flowdraw.desktop",
+  "build": {
+    "beforeDevCommand": "pnpm dev",
+    "devUrl": "http://localhost:5173",
+    "beforeBuildCommand": "pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "flowdraw",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 960,
+        "minHeight": 600,
+        "resizable": true,
+        "dragDropEnabled": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data: blob:; connect-src 'self' ipc: http://ipc.localhost; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "shortDescription": "Excalidraw drawings in local files",
+    "longDescription": "Standalone desktop app for Excalidraw drawings in local files: .excalidraw, Obsidian .excalidraw.md notes, and .excalidraw.svg / .excalidraw.png images that carry their drawing.",
+    "category": "Graphics and Design",
+    "publisher": "flowdraw",
+    "fileAssociations": [
+      {
+        "ext": ["excalidraw", "excalidraw.json"],
+        "name": "Excalidraw drawing",
+        "description": "Excalidraw drawing",
+        "role": "Editor",
+        "mimeType": "application/json"
+      },
+      {
+        "ext": ["excalidraw.md"],
+        "name": "Obsidian Excalidraw note",
+        "description": "Obsidian Excalidraw note",
+        "role": "Editor",
+        "mimeType": "text/markdown"
+      },
+      {
+        "ext": ["excalidraw.svg"],
+        "name": "Excalidraw SVG image",
+        "description": "SVG image with an embedded Excalidraw drawing",
+        "role": "Editor",
+        "mimeType": "image/svg+xml"
+      },
+      {
+        "ext": ["excalidraw.png"],
+        "name": "Excalidraw PNG image",
+        "description": "PNG image with an embedded Excalidraw drawing",
+        "role": "Editor",
+        "mimeType": "image/png"
+      }
+    ]
+  }
+}
